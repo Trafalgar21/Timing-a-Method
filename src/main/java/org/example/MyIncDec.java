@@ -1,0 +1,20 @@
+package org.example;
+
+public class MyIncDec implements IncDec {
+
+    private int x = 0;
+
+    public MyIncDec(int x) {
+        this.x = x;
+    }
+
+    @Override
+    public void increment() {
+        x++;
+    }
+
+    @Override
+    public void decrement() {
+        x--;
+    }
+}
